@@ -1,0 +1,10 @@
+# Venture Studio
+
+> Operativ intelligens för sent-stadie SaaS: analyser om AI, kapitalisering och datainfrastruktur.
+
+Topics: SaaS, AI, venture studio, datainfrastruktur, kapitalisering. Language: sv.
+
+## Key links
+
+- [Home](https://hylten.github.io/Venture-Studio/)
+- [Sitemap](https://hylten.github.io/Venture-Studio/sitemap.xml)
